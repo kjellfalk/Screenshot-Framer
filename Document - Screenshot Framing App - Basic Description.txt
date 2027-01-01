@@ -1,0 +1,41 @@
+Screenshot Framing app:
+
+	Core Functionality:
+	
+		• Runs on Windows OS;
+		• Pinnable to Taskbar;
+		• Multi-monitor compatible;
+		
+		• when launched, app populates a 'control panel' window:
+			# The description below takes certain inspiration from OP Auto Clicker 3.1.1 interface
+			
+			• control panel should be minimizable;
+			• control panel features a 'place/adjust frame' control mode:
+				# temporary placement mode
+				• click-and-drag 'crop'-style placement;
+			• control panel features a 'show frame' feature:
+				• 1-click and hold → pulse;
+				• double-click → toggle;
+				• user-programmable hotkey/combo in place of mouse-click input:
+					• for example: [CTRL] + [ALT] + [F];
+				
+		• frame behavior and attributes:
+			• simple visible frame border;
+			• persistant state {active, inactive};
+			• persistant positioning between app sessions;
+			• click-through / mouse transparency;
+			• resizable;
+			
+Version 1.0: DONE - KF 09/29/2026
+
+Post-release backlog (TODO):
+
+	+ FEATURE: shortcut/control to bind Frame to an application window directly, so that it moves and resizes with the dimensions of the 
+			   bound window;
+	
+	+ FEATURE: incremental file-naming, togglable;
+	
+	+ FEATURE: have [Place/adjust]-button change color to bright red or orange when toggled into mode, as a visual indicator/reminder to 
+			   toggle out of mode.
+			   
+	+ FEATURE: re-colorizable Frame border

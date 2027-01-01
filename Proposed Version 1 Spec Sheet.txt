@@ -1,0 +1,64 @@
+Application
+
+Screenshot Framing
+
+Windows desktop utility.
+
+	Control Panel
+	Normal Windows window
+	Minimizable
+	Closeable
+	Pinnable to taskbar
+	Contains:
+	Place / Adjust Frame
+	Show Frame
+	Hotkey configuration
+	optionally a small status indicator
+	Frame
+	Rectangular
+	Border only
+	No fill
+	Always-on-top while active
+	Click-through while not being adjusted
+	Persistent position
+	Persistent dimensions
+	Persistent active/inactive state
+	Placement
+
+Place / Adjust Frame
+
+	Enter adjustment mode
+	Click-drag to create/reposition frame
+	Resize via edges/corners
+	Exit adjustment mode
+	Preserve resulting geometry
+	Visibility
+
+Show Frame
+
+	Press-and-hold → frame visible only while held
+	Double-click → toggle persistent visibility
+	Configurable global hotkey → toggle visibility
+	Frame retains its geometry when hidden
+	Persistence
+
+Save:
+
+	frame position
+	frame dimensions
+	visibility state
+	hotkey
+	Initial scope
+	One frame
+	One configuration
+	One Windows desktop/virtual desktop coordinate space
+	No actual screenshot capture
+
+	
+Hotkeys
+────────────────────────
+	Toggle frame:
+	[ Ctrl + Alt + F ]
+
+	Capture screenshot:
+	[ Ctrl + Shift + S ]
